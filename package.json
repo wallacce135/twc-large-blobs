@@ -1,0 +1,12 @@
+{
+  "name": "twc-registry-large-blob-node",
+  "version": "1.0.0",
+  "description": "Test Node.js application with committed node_modules (~1.5GB) to test Container Registry large blob handling",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

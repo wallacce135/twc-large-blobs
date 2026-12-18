@@ -1,0 +1,5 @@
+# node_modules is intentionally NOT ignored and MUST be committed to git
+# to test large (~1.5GB) blob handling in Container Registry.
+.DS_Store
+*.log
+.env
